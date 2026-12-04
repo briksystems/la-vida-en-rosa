@@ -1,0 +1,7 @@
+wrangler.jsonc
+.assetsignore
+.wrangler
+.git
+.DS_Store
+Icon*
+node_modules
